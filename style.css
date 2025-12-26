@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fffaf0;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 40px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #555;
+  margin: 0 10px;
+  font-size: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  background: #000;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.hero {
+  display: flex;
+  gap: 100px;
+  margin-top: 80px;
+  align-items: center;
+}
+
+.hero-left,
+.hero-right {
+  flex: 1;
+}
+
+.hero-left img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-right h1 {
+  font-size: 60px;
+}
+
+.hero-right p {
+  color: #555;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.but {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-primary {
+  text-decoration: none;
+  background: #085b82;
+  padding: 10px 10px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.btn-link {
+  text-decoration: none;
+  color: #fff;
+  background: #085b82;
+  padding: 10px 10px;
+  border-radius: 20px;
+}
+
+.text {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.text strong {
+  font-size: 40px;
+}
+
+.text span {
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero-left img {
+    max-width: 80%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .hero-right {
+    text-align: center;
+    align-items: center;
+  }
+}
